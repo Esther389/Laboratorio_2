@@ -31,8 +31,8 @@ describe('ToggleSwitch Component', () => {
   });
 });
 
-  it('debe aparecer marcado cuando defaultChecked es true', () => {
-     render(<ToggleSwitch label="Prueba" defaultChecked={true} />);
-     const switchElement = screen.getByRole('switch', { name: /prueba/i });
-     expect(switchElement).toBeChecked();
+it('debe aparecer marcado cuando defaultChecked es true', () => {
+  render(<ToggleSwitch label="Prueba" defaultChecked={true} />);
+  const switchElement = screen.getByRole('switch', { name: /prueba/i });
+  expect(switchElement).toBeChecked();
 });
